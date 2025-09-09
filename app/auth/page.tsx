@@ -41,7 +41,7 @@ export default function AuthPage() {
   };
 
   return (
-    <main className="flex flex-col items-center justify-center min-h-screen">
+    <mai className="flex flex-col items-center justify-center min-h-screen">
       <h1 className="text-2xl font-bold mb-4">
         {isSignUp ? "Sign Up" : "Login"}
       </h1>
