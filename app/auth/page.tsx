@@ -40,7 +40,7 @@ export default function AuthPage() {
     }
   };
 
-  return (
+  reurn (
     <mai className="flex flex-col items-center justify-center min-h-screen">
       <h1 className="text-2xl font-bold mb-4">
         {isSignUp ? "Sign Up" : "Login"}
